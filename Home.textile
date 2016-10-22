@@ -1,5 +1,7 @@
 Welcome to the css_ajib wiki!
 
+
+<pre><code>
 /*----------------
  *   PAGING
  *--------------*/
@@ -16,3 +18,4 @@ Welcome to the css_ajib wiki!
 		<a href="#" class='nextprev'>Akhir</a>
 	</div>
 </div>
+</code></pre>
