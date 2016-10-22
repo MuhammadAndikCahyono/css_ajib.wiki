@@ -1,5 +1,8 @@
 Welcome to the css_ajib wiki!
-`<div class="wrapper">
+/*----------------
+ *   PAGING
+ *--------------*/
+<div class="wrapper">
 	<div class="paging">
 		<span class='nextprev'>Awal</span>
 		<span class='nextprev'>Kembali</span>
@@ -11,5 +14,4 @@ Welcome to the css_ajib wiki!
 		<a href="#" class='nextprev'>Lanjut</a>
 		<a href="#" class='nextprev'>Akhir</a>
 	</div>
-</div>`
-
+</div>
